@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.MonitorQualityTrendsController">
+   <children>
+      <Button layoutX="274.0" layoutY="55.0" mnemonicParsing="false" onAction="#loadTrendsOC" text="Load Trends" />
+      <TextArea fx:id="summaryTA" layoutX="47.0" layoutY="80.0" prefHeight="200.0" prefWidth="200.0" promptText="Summary" />
+   </children>
+</AnchorPane>

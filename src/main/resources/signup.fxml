@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.SingUpController">
+   <children>
+      <Label layoutX="180.0" layoutY="54.0" text="A2 Products (pvt) Ltd.">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Label layoutX="192.0" layoutY="188.0" text="Email :" />
+      <TextField fx:id="userNameTF" layoutX="256.0" layoutY="147.0" />
+      <TextField fx:id="emailTF" layoutX="256.0" layoutY="184.0" />
+      <Label layoutX="190.0" layoutY="151.0" text="Username :" />
+      <Button layoutX="256.0" layoutY="326.0" mnemonicParsing="false" onAction="#createAccountOC" text="Create an Account" />
+      <TextField fx:id="phoneTF" layoutX="256.0" layoutY="218.0" />
+      <TextField fx:id="passwordTF" layoutX="256.0" layoutY="253.0" />
+      <Label layoutX="192.0" layoutY="222.0" text="Phone :" />
+      <Label layoutX="192.0" layoutY="257.0" text="Password :" />
+      <Label layoutX="221.0" layoutY="290.0">
+         <font>
+            <Font size="9.5" />
+         </font>
+      </Label>
+      <CheckBox fx:id="termAndConditionsCheckBox" layoutX="192.0" layoutY="290.0" mnemonicParsing="false" text="I have read &amp; agree to the Terms and Conditions.">
+         <font>
+            <Font size="9.5" />
+         </font>
+      </CheckBox>
+      <Label fx:id="errorL" layoutX="201.0" layoutY="356.0" prefHeight="38.0" prefWidth="216.0" />
+   </children>
+</AnchorPane>

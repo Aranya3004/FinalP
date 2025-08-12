@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.Delivery.UpdatePersonalProfileInfoController">
+   <children>
+      <TextField layoutX="203.0" layoutY="50.0" promptText="Name: " />
+      <TextField layoutX="203.0" layoutY="83.0" promptText="Phone: " />
+      <TextField layoutX="203.0" layoutY="122.0" promptText="Address: " />
+      <Button layoutX="233.0" layoutY="200.0" mnemonicParsing="false" text="Save Changes" />
+   </children>
+</AnchorPane>
