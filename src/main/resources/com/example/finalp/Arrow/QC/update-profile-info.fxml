@@ -4,12 +4,11 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.UpdateProfileInfoController">
    <children>
-      <TextField layoutX="177.0" layoutY="62.0" promptText="Name: " />
-      <TextField layoutX="177.0" layoutY="98.0" promptText="Phone: " />
-      <TextField layoutX="177.0" layoutY="138.0" promptText="Email: " />
-      <Button layoutX="252.0" layoutY="217.0" mnemonicParsing="false" text="Save" />
+      <TextField fx:id="nameTF" layoutX="177.0" layoutY="62.0" promptText="Name: " />
+      <TextField fx:id="phoneTF" layoutX="177.0" layoutY="98.0" promptText="Phone: " />
+      <TextField fx:id="emailTF" layoutX="177.0" layoutY="138.0" promptText="Email: " />
+      <Button layoutX="185.0" layoutY="218.0" mnemonicParsing="false" onAction="#saveOC" prefHeight="95.0" prefWidth="133.0" text="Save" />
    </children>
 </AnchorPane>

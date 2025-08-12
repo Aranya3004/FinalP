@@ -5,12 +5,11 @@
 <?import javafx.scene.control.DatePicker?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.Delivery.UpdateDeliveryStatusController">
    <children>
-      <ComboBox layoutX="216.0" layoutY="59.0" prefWidth="150.0" promptText="Delivery ID" />
-      <ComboBox layoutX="216.0" layoutY="106.0" prefWidth="150.0" promptText="Status" />
-      <DatePicker layoutX="204.0" layoutY="153.0" promptText="Date of Delivery: " />
-      <Button layoutX="265.0" layoutY="209.0" mnemonicParsing="false" text="Update" />
+      <ComboBox fx:id="deliveryIDComboB" layoutX="216.0" layoutY="59.0" prefWidth="150.0" promptText="Delivery ID" />
+      <ComboBox fx:id="StatusComboB" layoutX="216.0" layoutY="106.0" prefWidth="150.0" promptText="Status" />
+      <DatePicker fx:id="deliveryDP" layoutX="204.0" layoutY="153.0" promptText="Date of Delivery: " />
+      <Button layoutX="265.0" layoutY="209.0" mnemonicParsing="false" onAction="#updateOC" text="Update" />
    </children>
 </AnchorPane>

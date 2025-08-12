@@ -6,16 +6,15 @@
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.ViewPrevInspectionReportController">
    <children>
-      <DatePicker layoutX="213.0" layoutY="82.0" promptText="Select Date " />
-      <Button layoutX="256.0" layoutY="129.0" mnemonicParsing="false" text="Fetch Reports" />
-      <TableView layoutX="46.0" layoutY="174.0" prefHeight="200.0" prefWidth="517.0">
+      <DatePicker fx:id="selectDateDP" layoutX="213.0" layoutY="82.0" promptText="Select Date " />
+      <Button layoutX="256.0" layoutY="129.0" mnemonicParsing="false" onAction="#fetchReportsOC" text="Fetch Reports" />
+      <TableView fx:id="inpectionReportTV" layoutX="46.0" layoutY="174.0" prefHeight="200.0" prefWidth="517.0">
         <columns>
-          <TableColumn prefWidth="161.0" text="Batch Id" />
-          <TableColumn prefWidth="143.0" text="Result" />
-            <TableColumn prefWidth="212.0" text="Notes" />
+          <TableColumn fx:id="batchIDColumn" prefWidth="161.0" text="Batch Id" />
+          <TableColumn fx:id="resultColumn" prefWidth="143.0" text="Result" />
+            <TableColumn fx:id="notesColumn" prefWidth="212.0" text="Notes" />
         </columns>
       </TableView>
    </children>

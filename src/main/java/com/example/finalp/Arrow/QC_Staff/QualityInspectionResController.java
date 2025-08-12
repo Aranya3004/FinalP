@@ -7,14 +7,16 @@ import javafx.scene.control.TextArea;
 public class QualityInspectionResController
 {
     @javafx.fxml.FXML
-    private ComboBox resultComboB;
+    private ComboBox <String>resultComboB;
     @javafx.fxml.FXML
-    private ComboBox batchIDComboB;
+    private ComboBox<String> batchIDComboB;
     @javafx.fxml.FXML
     private TextArea inspectionNotesTA;
 
     @javafx.fxml.FXML
     public void initialize() {
+        resultComboB.getItems().addAll(" ");
+        batchIDComboB.getItems().addAll(" ");
     }
 
     @javafx.fxml.FXML

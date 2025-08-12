@@ -4,15 +4,14 @@
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.ViewListBatchesInspectionController">
    <children>
-      <TableView layoutX="54.0" layoutY="100.0" prefHeight="200.0" prefWidth="526.0">
+      <TableView fx:id="viewListTV" layoutX="54.0" layoutY="100.0" prefHeight="200.0" prefWidth="526.0">
         <columns>
-          <TableColumn prefWidth="116.0" text="Batch ID" />
-          <TableColumn prefWidth="95.0" text="Product Type" />
-            <TableColumn prefWidth="173.0" text="Production Date" />
-            <TableColumn minWidth="8.0" prefWidth="141.0" text="Assigned Inspector" />
+          <TableColumn fx:id="batchIDColumn" prefWidth="116.0" text="Batch ID" />
+          <TableColumn fx:id="productTypeColumn" prefWidth="95.0" text="Product Type" />
+            <TableColumn fx:id="productionDateColumn" prefWidth="173.0" text="Production Date" />
+            <TableColumn fx:id="assignedInspectorColumn" minWidth="8.0" prefWidth="141.0" text="Assigned Inspector" />
         </columns>
       </TableView>
    </children>

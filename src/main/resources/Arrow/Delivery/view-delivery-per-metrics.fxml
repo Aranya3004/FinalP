@@ -4,10 +4,9 @@
 <?import javafx.scene.control.TextArea?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.Delivery.ViewDeliveryPerMetricsController">
    <children>
-      <Button layoutX="257.0" layoutY="66.0" mnemonicParsing="false" text="Fetch Metrics" />
-      <TextArea layoutX="78.0" layoutY="110.0" prefHeight="200.0" prefWidth="488.0" />
+      <Button layoutX="257.0" layoutY="66.0" mnemonicParsing="false" onAction="#fetchMtaricsOC" text="Fetch Metrics" />
+      <TextArea fx:id="viewDeliveryTA" layoutX="78.0" layoutY="110.0" prefHeight="200.0" prefWidth="488.0" />
    </children>
 </AnchorPane>
