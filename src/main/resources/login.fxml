@@ -6,7 +6,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.LogInController">
    <children>
       <Label layoutX="191.0" layoutY="42.0" text="A2 Products (pvt) Ltd.">
@@ -21,6 +20,7 @@
       <Button layoutX="292.0" layoutY="219.0" mnemonicParsing="false" onAction="#loginOC" text="Login" />
       <Label layoutX="230.0" layoutY="269.0" text="If you  don't have any account yet:" />
       <Button layoutX="264.0" layoutY="301.0" mnemonicParsing="false" onAction="#createAnAccountOC" text="Create an Account" />
-      <Label fx:id="errorL" layoutX="233.0" layoutY="334.0" prefHeight="51.0" prefWidth="175.0" text="Label" />
+      <Label fx:id="errorL" layoutX="233.0" layoutY="334.0" prefHeight="51.0" prefWidth="175.0" />
+      <Label layoutX="376.0" layoutY="80.0" text="SINCE 1999" />
    </children>
 </AnchorPane>
