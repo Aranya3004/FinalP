@@ -1,17 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.DashboardController">
+<AnchorPane prefHeight="400.0" prefWidth="559.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.DashboardController">
    <children>
-      <Button layoutX="45.0" layoutY="51.0" mnemonicParsing="false" onAction="#viewBatchForInspectionOC" text="View Batches for Inspection" />
-      <Button layoutX="57.0" layoutY="98.0" mnemonicParsing="false" onAction="#enterInspectionResultOC" text="Enter Inspection Result" />
-      <Button layoutX="74.0" layoutY="150.0" mnemonicParsing="false" onAction="#generateReportOC" text="Generate Report" />
-      <Button layoutX="70.0" layoutY="208.0" mnemonicParsing="false" onAction="#viewPastReportOC" text="View Past Reports" />
-      <Button layoutX="61.0" layoutY="252.0" mnemonicParsing="false" onAction="#submitDefectReportOC" text="Submit Defect Report" />
-      <Button layoutX="77.0" layoutY="292.0" mnemonicParsing="false" onAction="#MonitorTrendsOC" text="Monitor Trends" />
-      <Button layoutX="236.0" layoutY="292.0" mnemonicParsing="false" onAction="#editProfileOC" prefHeight="56.0" prefWidth="98.0" text="Edit Profile" />
-      <Button layoutX="376.0" layoutY="299.0" mnemonicParsing="false" onAction="#signOutOC" prefHeight="41.0" prefWidth="111.0" text="Sign Out" />
+      <Button layoutX="55.0" layoutY="126.0" mnemonicParsing="false" onAction="#viewBatchForInspectionOC" text="View Batches for Inspection" />
+      <Button layoutX="55.0" layoutY="169.0" mnemonicParsing="false" onAction="#enterInspectionResultOC" prefHeight="25.0" prefWidth="162.0" text="Enter Inspection Result" />
+      <Button layoutX="55.0" layoutY="211.0" mnemonicParsing="false" onAction="#generateReportOC" prefHeight="25.0" prefWidth="162.0" text="Generate Report" />
+      <Button layoutX="55.0" layoutY="255.0" mnemonicParsing="false" onAction="#viewPastReportOC" prefHeight="25.0" prefWidth="162.0" text="View Past Reports" />
+      <Button layoutX="55.0" layoutY="298.0" mnemonicParsing="false" onAction="#submitDefectReportOC" prefHeight="25.0" prefWidth="162.0" text="Submit Defect Report" />
+      <Button layoutX="55.0" layoutY="338.0" mnemonicParsing="false" onAction="#MonitorTrendsOC" prefHeight="25.0" prefWidth="162.0" text="Monitor Trends" />
+      <Button layoutX="259.0" layoutY="308.0" mnemonicParsing="false" onAction="#editProfileOC" prefHeight="56.0" prefWidth="98.0" text="Edit Profile" />
+      <Button layoutX="393.0" layoutY="308.0" mnemonicParsing="false" onAction="#signOutOC" prefHeight="56.0" prefWidth="98.0" text="Sign Out" />
+      <Label layoutX="143.0" layoutY="43.0" text="BONJOUR Q.C. MAN">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
    </children>
 </AnchorPane>

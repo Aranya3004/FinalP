@@ -6,6 +6,7 @@ import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
+import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
@@ -16,9 +17,9 @@ public class LogInController
     @javafx.fxml.FXML
     private TextField userNameTF;
     @javafx.fxml.FXML
-    private TextField passwordTF;
-    @javafx.fxml.FXML
     private Label errorL;
+    @javafx.fxml.FXML
+    private PasswordField passwordTF;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -44,8 +45,14 @@ public class LogInController
         if (username.isEmpty()||password.isEmpty()){
             errorL.setText("Please Fill All Data");
         }
-        else if (username.equals("QCStaff") && password.equals("123QC") ){
+        else if (username.equals("QC") && password.equals("1234") ){
             Parent root = FXMLLoader.load(getClass().getResource("/com/example/finalp/Arrow/QC/dashboard.fxml"));
+            stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+            scene = new Scene(root);
+            stage.setScene(scene);
+        }
+        else if (username.equals("DELIVERY") && password.equals("1234") ){
+            Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/dashboard.fxml"));
             stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
             scene = new Scene(root);
             stage.setScene(scene);

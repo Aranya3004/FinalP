@@ -58,4 +58,12 @@ public class SingUpController
         }
 
     }
+
+    @javafx.fxml.FXML
+    public void backOC(ActionEvent actionEvent) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource("/login.fxml"));
+        stage=(Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        scene =new Scene(root);
+        stage.setScene(scene);
+    }
 }

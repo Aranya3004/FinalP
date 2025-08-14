@@ -2,20 +2,28 @@
 
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.ViewPrevInspectionReportController">
    <children>
-      <DatePicker fx:id="selectDateDP" layoutX="213.0" layoutY="82.0" promptText="Select Date " />
-      <Button layoutX="256.0" layoutY="129.0" mnemonicParsing="false" onAction="#fetchReportsOC" text="Fetch Reports" />
-      <TableView fx:id="inpectionReportTV" layoutX="46.0" layoutY="174.0" prefHeight="200.0" prefWidth="517.0">
+      <DatePicker fx:id="selectDateDP" layoutX="74.0" layoutY="334.0" promptText="Select Date " />
+      <Button layoutX="333.0" layoutY="334.0" mnemonicParsing="false" onAction="#fetchReportsOC" text="Fetch Reports" />
+      <TableView fx:id="inpectionReportTV" layoutX="41.0" layoutY="132.0" prefHeight="189.0" prefWidth="517.0">
         <columns>
           <TableColumn fx:id="batchIDColumn" prefWidth="161.0" text="Batch Id" />
           <TableColumn fx:id="resultColumn" prefWidth="143.0" text="Result" />
             <TableColumn fx:id="notesColumn" prefWidth="212.0" text="Notes" />
         </columns>
       </TableView>
+      <Button layoutX="512.0" layoutY="360.0" mnemonicParsing="false" onAction="#homeOC" text="HOME" />
+      <Label layoutX="121.0" layoutY="39.0" text="PAST INSPECTOIN REPORT">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
    </children>
 </AnchorPane>

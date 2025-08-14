@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.SingUpController">
    <children>
       <Label layoutX="180.0" layoutY="54.0" text="A2 Products (pvt) Ltd.">
@@ -35,5 +34,6 @@
          </font>
       </CheckBox>
       <Label fx:id="errorL" layoutX="201.0" layoutY="356.0" prefHeight="38.0" prefWidth="216.0" />
+      <Button layoutX="540.0" layoutY="362.0" mnemonicParsing="false" onAction="#backOC" prefHeight="17.0" prefWidth="46.0" text="back" />
    </children>
 </AnchorPane>
