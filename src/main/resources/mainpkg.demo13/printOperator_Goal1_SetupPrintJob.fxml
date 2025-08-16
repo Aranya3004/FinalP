@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="271.0" prefWidth="502.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mainpkg.demo13.printOperator_Goal1_SetupPrintJobController">
+
+    <children>
+        <Label layoutX="20.0" layoutY="10.0" style="-fx-font-size:16px; -fx-font-weight:bold;" text="Set Up Print Job" />
+
+        <Label layoutX="20.0" layoutY="50.0" text="Select Job" />
+        <ComboBox fx:id="selectJobCB" layoutX="160.0" layoutY="46.0" prefWidth="320.0" promptText="Select assigned job" />
+
+        <Label layoutX="20.0" layoutY="90.0" text="Print Settings" />
+        <TextField fx:id="colorTF" layoutX="160.0" layoutY="86.0" prefWidth="100.0" promptText="Colors" />
+        <TextField fx:id="paperSizeTF" layoutX="270.0" layoutY="86.0" prefWidth="100.0" promptText="Paper Size" />
+        <TextField fx:id="copiesTF" layoutX="380.0" layoutY="86.0" prefWidth="100.0" promptText="Copies" />
+
+        <Button layoutX="160.0" layoutY="130.0" onAction="#markSetupDoneOA" prefWidth="150.0" text="Mark Setup Done" />
+
+        <Label fx:id="confirmationLabel" layoutX="160.0" layoutY="170.0" prefWidth="320.0" textFill="green" />
+      <Button layoutX="404.0" layoutY="219.0" mnemonicParsing="false" onAction="#HomeOA" text="Home" />
+    </children>
+</AnchorPane>

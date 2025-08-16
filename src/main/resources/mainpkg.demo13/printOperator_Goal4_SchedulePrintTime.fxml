@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="250.0" prefWidth="514.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mainpkg.demo13.printOperator_Goal4_SchedulePrintTimeController">
+
+    <children>
+        <Label layoutX="20.0" layoutY="10.0" style="-fx-font-size:16px; -fx-font-weight:bold;" text="Schedule Print Time" />
+
+        <Label layoutX="20.0" layoutY="50.0" text="Select Job" />
+        <ComboBox fx:id="selectJobCB" layoutX="160.0" layoutY="46.0" prefWidth="320.0" promptText="Select assigned job" />
+
+        <Label layoutX="20.0" layoutY="90.0" text="Choose Time Slot" />
+        <DatePicker fx:id="chooseTimeSlotDP" layoutX="160.0" layoutY="86.0" prefWidth="150.0" />
+        <ComboBox fx:id="chooseTimeSlotCB" layoutX="320.0" layoutY="86.0" prefWidth="160.0" promptText="Select Slot" />
+
+        <Button layoutX="160.0" layoutY="130.0" onAction="#bookSlotOA" prefWidth="150.0" text="Book Slot" />
+        <Label fx:id="confirmationLabel" layoutX="160.0" layoutY="170.0" prefWidth="320.0" textFill="green" />
+      <Button layoutX="388.0" layoutY="179.0" mnemonicParsing="false" onAction="#HomeOA" text="Home" />
+    </children>
+</AnchorPane>

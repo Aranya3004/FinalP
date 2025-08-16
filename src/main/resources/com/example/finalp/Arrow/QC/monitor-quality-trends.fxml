@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.MonitorQualityTrendsController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC.MonitorQualityTrendsController">
    <children>
       <Button layoutX="67.0" layoutY="155.0" mnemonicParsing="false" onAction="#loadTrendsOC" prefHeight="65.0" prefWidth="81.0" text="Load Trends" />
       <TextArea fx:id="summaryTA" layoutX="227.0" layoutY="146.0" prefHeight="200.0" prefWidth="200.0" promptText="Summary" />

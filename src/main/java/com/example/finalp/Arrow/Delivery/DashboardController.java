@@ -1,85 +1,53 @@
 package com.example.finalp.Arrow.Delivery;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
-import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
-
 import java.io.IOException;
 
-public class DashboardController
-{
-    @javafx.fxml.FXML
-    public void initialize() {
-    }
-    private Parent root;
-    private Stage stage;
-    private Scene scene;
+public class DashboardController {
 
-
-    @javafx.fxml.FXML
-    public void viewDeliveryPerformanceMetricsOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/view-delivery-per-metrics.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    @FXML
+    void loadScreen(String fxmlFile, ActionEvent event) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource(fxmlFile));
+        Stage stage = (Stage) ((javafx.scene.Node)event.getSource()).getScene().getWindow();
+        stage.setScene(new Scene(root));
+        stage.show();
     }
 
-    @javafx.fxml.FXML
-    public void signOutOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/login.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    // Make sure these method names match exactly what's in your FXML
+    @FXML public void viewAssignedDeliveriesOC(ActionEvent event) throws IOException {
+        loadScreen("/Arrow/Delivery/view-assigned-delivery.fxml", event);
     }
 
-    @javafx.fxml.FXML
-    public void updateDeliveryStatusOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/update-delivery-status.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    @FXML public void updateDeliveryStatusOC(ActionEvent event) throws IOException {
+        loadScreen("/Arrow/Delivery/update-delivery-status.fxml", event);
     }
 
-    @javafx.fxml.FXML
-    public void viewAssignedDeliveriesOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/view-assigned-delivery.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    @FXML public void viewDeliveryScheduleOC(ActionEvent event) throws IOException {
+        loadScreen("/Arrow/Delivery/view-delivery-schedule.fxml", event);
     }
 
-    @javafx.fxml.FXML
-    public void updatePersonalProfileInfoOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/update-personal-profile-info.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    @FXML public void reportDeliveryIssuesOC(ActionEvent event) throws IOException {
+        loadScreen("/Arrow/Delivery/report-delivery-issues.fxml", event);
     }
 
-    @javafx.fxml.FXML
-    public void viewDeliveryScheduleOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/view-delivery-schedule.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    @FXML public void generateDeliveryReportOC(ActionEvent event) throws IOException {
+        loadScreen("/Arrow/Delivery/gen-delivery-sum-report.fxml", event);
     }
 
-    @javafx.fxml.FXML
-    public void reportDeliveryIssuesOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/report-delivery-issues.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    @FXML public void viewDeliveryPerformanceMetricsOC(ActionEvent event) throws IOException {
+        loadScreen("/Arrow/Delivery/view-delivery-per-metrics.fxml", event);
     }
 
-    @javafx.fxml.FXML
-    public void generateDeliveryReportOC(ActionEvent actionEvent) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/gen-delivery-sum-report.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
-        scene = new Scene(root);
-        stage.setScene(scene);
+    @FXML public void updatePersonalProfileInfoOC(ActionEvent event) throws IOException {
+        loadScreen("/Arrow/Delivery/update-personal-profile-info.fxml", event);
+    }
+
+    @FXML public void signOutOC(ActionEvent event) throws IOException {
+        loadScreen("/login.fxml", event);
     }
 }

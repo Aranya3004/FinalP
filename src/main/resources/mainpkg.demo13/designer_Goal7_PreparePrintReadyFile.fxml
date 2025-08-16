@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="336.0" prefWidth="508.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mainpkg.demo13.designer_Goal7_PreparePrintReadyFileController">
+
+    <children>
+        <Label layoutX="20" layoutY="10" style="-fx-font-size:16px;-fx-font-weight:bold;" text="Prepare Print-Ready File" />
+
+        <Label layoutX="20" layoutY="50" text="Select File" />
+        <ComboBox fx:id="selectFileCB" layoutX="160" layoutY="46" prefWidth="320" promptText="Select a file" />
+
+        <Label layoutX="20" layoutY="90" text="Color Mode" />
+        <ComboBox fx:id="colorModeCB" layoutX="160" layoutY="86" prefWidth="150" promptText="Select color mode" />
+
+        <Button layoutX="160" layoutY="130" onAction="#finalizeOA" prefWidth="150" text="Finalize File" />
+
+        <Label fx:id="confirmationLabel" layoutX="160" layoutY="170" prefWidth="320" textFill="green" />
+      <Button layoutX="411.0" layoutY="263.0" mnemonicParsing="false" onAction="#HomeOA" text="Home" />
+    </children>
+</AnchorPane>

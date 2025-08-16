@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="170.0" prefWidth="530.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mainpkg.demo13.printOperator_Goal5_HandlePrintErrorsController">
+
+    <children>
+        <Label layoutX="20.0" layoutY="10.0" style="-fx-font-size:16px; -fx-font-weight:bold;" text="Handle Print Errors" />
+
+        <Label layoutX="20.0" layoutY="50.0" text="Current Error" />
+        <TextField fx:id="currentErrorTF" layoutX="160.0" layoutY="46.0" prefWidth="320.0" promptText="Error message" />
+
+        <Button layoutX="160.0" layoutY="90.0" onAction="#resolveOA" prefWidth="150.0" text="Resolve Error" />
+        <Label fx:id="confirmationLabel" layoutX="160.0" layoutY="130.0" prefWidth="320.0" textFill="green" />
+      <Button layoutX="443.0" layoutY="118.0" mnemonicParsing="false" onAction="#HomeOA" text="Home" />
+    </children>
+</AnchorPane>

@@ -1,43 +1,84 @@
 package com.example.finalp.Arrow.Delivery;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
-import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.DatePicker;
+import javafx.scene.control.*;
 import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class UpdateDeliveryStatusController
-{
-    @javafx.fxml.FXML
-    private ComboBox <String>deliveryIDComboB;
-    @javafx.fxml.FXML
-    private DatePicker deliveryDP;
-    @javafx.fxml.FXML
-    private ComboBox <String>StatusComboB;
+import static com.example.finalp.Arrow.Delivery.dataStorage.deliveryDataArrayList;
 
-    @javafx.fxml.FXML
-    public void initialize() {
-        deliveryIDComboB.getItems().addAll("");
-        StatusComboB.getItems().addAll("");
-    }
-    private Parent root;
+public class UpdateDeliveryStatusController {
+
+    @FXML
+    private TableView<deliveryData> deliveryTableView;
+
+    @FXML
+    private TableColumn<deliveryData, String> batchIDColumn;
+
+    @FXML
+    private TableColumn<deliveryData, String> customerColumn;
+
+    @FXML
+    private TableColumn<deliveryData, String> addressColumn;
+
+    @FXML
+    private TableColumn<deliveryData, String> statusColumn;
+
+    @FXML
+    private TextField batchIDTF;
+
+    @FXML
+    private Label errorL;
+
     private Stage stage;
     private Scene scene;
 
-    @javafx.fxml.FXML
-    public void updateOC(ActionEvent actionEvent) {
+    @FXML
+    public void initialize() {
+        batchIDColumn.setCellValueFactory(new javafx.scene.control.cell.PropertyValueFactory<>("batchID"));
+        customerColumn.setCellValueFactory(new javafx.scene.control.cell.PropertyValueFactory<>("customerName"));
+        addressColumn.setCellValueFactory(new javafx.scene.control.cell.PropertyValueFactory<>("address"));
+        statusColumn.setCellValueFactory(new javafx.scene.control.cell.PropertyValueFactory<>("status"));
+
+        deliveryTableView.getItems().setAll(deliveryDataArrayList);
     }
 
-    @javafx.fxml.FXML
-    public void homeOC(ActionEvent actionEvent) throws IOException {
+    @FXML
+    public void updateOC(ActionEvent event) {
+        String batchIDInput = batchIDTF.getText().trim();
+
+        if (batchIDInput.isEmpty()) {
+            errorL.setText("Enter a Batch ID");
+            return;
+        }
+
+        boolean found = false;
+        for (deliveryData d : deliveryDataArrayList) {
+            if (d.getBatchID().equalsIgnoreCase(batchIDInput)) {
+                d.setStatus("Delivered");  // Update status
+                deliveryTableView.refresh();
+                errorL.setText("Updated successfully!");
+                found = true;
+                break;
+            }
+        }
+
+        if (!found) {
+            errorL.setText("Batch ID not found");
+        }
+    }
+
+    @FXML
+    public void homeOC(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/Arrow/Delivery/dashboard.fxml"));
-        stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        stage = (Stage) ((javafx.scene.Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
+        stage.show();
     }
 }

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="463.0" prefWidth="715.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mainpkg.demo13.designer_Goal2_UploadDesignAssetsController">
+   <children>
+      <Label layoutX="36.0" layoutY="30.0" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Upload Design Assets" />
+      <Label layoutX="253.0" layoutY="36.0" style="-fx-text-fill: -fx-text-inner-color;" text="Select files, preview, then upload." />
+      <Button layoutX="26.0" layoutY="77.0" onAction="#selectFilesOA" text="Select Files…" />
+      <Button layoutX="148.0" layoutY="77.0" onAction="#uploadOA" text="Upload" />
+      <Button layoutX="239.0" layoutY="77.0" onAction="#removeSelectedOA" text="Remove Selected" />
+      <Button layoutX="377.0" layoutY="77.0" onAction="#clearListOA" text="Clear List" />
+      <Button layoutX="534.0" layoutY="77.0" onAction="#cancelOA" text="Cancel" />
+      <TableView fx:id="assetsTV" layoutX="36.0" layoutY="135.0" prefHeight="277.0" prefWidth="642.0">
+        <columns>
+          <TableColumn fx:id="nameTC" prefWidth="187.9999656677246" text="File Name" />
+            <TableColumn fx:id="sizeTC" prefWidth="132.80006408691406" text="Size" />
+            <TableColumn fx:id="statusTC" prefWidth="151.199951171875" text="Status" />
+            <TableColumn fx:id="TypeTC" prefWidth="164.00006103515625" text="Type" />
+        </columns>
+      </TableView>
+      <Button layoutX="627.0" layoutY="424.0" mnemonicParsing="false" onAction="#HomeOA" text="Home" />
+   </children>
+</AnchorPane>

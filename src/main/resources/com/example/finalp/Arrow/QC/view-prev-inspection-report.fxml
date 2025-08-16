@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
-<?import javafx.scene.control.DatePicker?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.ViewPrevInspectionReportController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC.ViewPrevInspectionReportController">
    <children>
-      <DatePicker fx:id="selectDateDP" layoutX="74.0" layoutY="334.0" promptText="Select Date " />
-      <Button layoutX="333.0" layoutY="334.0" mnemonicParsing="false" onAction="#fetchReportsOC" text="Fetch Reports" />
+      <Button layoutX="333.0" layoutY="334.0" mnemonicParsing="false" onAction="#requestReprintOC" text="Request Reprint" />
       <TableView fx:id="inpectionReportTV" layoutX="41.0" layoutY="132.0" prefHeight="189.0" prefWidth="517.0">
         <columns>
           <TableColumn fx:id="batchIDColumn" prefWidth="161.0" text="Batch Id" />
@@ -25,5 +24,7 @@
             <Font size="30.0" />
          </font>
       </Label>
+      <TextField fx:id="batchIdTF" layoutX="169.0" layoutY="334.0" />
+      <Label layoutX="85.0" layoutY="338.0" text="Batch ID :" />
    </children>
 </AnchorPane>

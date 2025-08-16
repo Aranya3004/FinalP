@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mainpkg.demo13.printOperator_Goal2_DownloadDesignFilesController">
+   <children>
+      <Label layoutX="30.0" layoutY="20.0" style="-fx-font-size:16px; -fx-font-weight:bold;" text="Download Design Files" />
+      <Label layoutX="47.0" layoutY="69.0" text="Select Job" />
+      <ComboBox fx:id="jobCombo" layoutX="172.0" layoutY="65.0" prefWidth="320.0" promptText="Select assigned job" />
+      <TableView fx:id="designTable" layoutX="47.0" layoutY="118.0" prefHeight="184.0" prefWidth="462.0">
+         <columns>
+            <TableColumn fx:id="idColumn" prefWidth="100" text="Design ID" />
+            <TableColumn fx:id="titleColumn" prefWidth="180" text="Title" />
+            <TableColumn fx:id="formatColumn" prefWidth="90" text="Format" />
+            <TableColumn fx:id="sizeColumn" prefWidth="90" text="Size" />
+         </columns>
+      </TableView>
+      <Button fx:id="downloadBtn" layoutX="215.0" layoutY="332.0" onAction="#handleDownloadFiles" prefWidth="150.0" text="Download Files" />
+      <Button layoutX="476.0" layoutY="345.0" mnemonicParsing="false" onAction="#HomeOA" text="Home" />
+   </children>
+</AnchorPane>

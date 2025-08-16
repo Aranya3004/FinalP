@@ -5,13 +5,13 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="559.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.DashboardController">
+<AnchorPane prefHeight="400.0" prefWidth="559.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC.DashboardController">
    <children>
       <Button layoutX="55.0" layoutY="126.0" mnemonicParsing="false" onAction="#viewBatchForInspectionOC" text="View Batches for Inspection" />
       <Button layoutX="55.0" layoutY="169.0" mnemonicParsing="false" onAction="#enterInspectionResultOC" prefHeight="25.0" prefWidth="162.0" text="Enter Inspection Result" />
-      <Button layoutX="55.0" layoutY="211.0" mnemonicParsing="false" onAction="#generateReportOC" prefHeight="25.0" prefWidth="162.0" text="Generate Report" />
-      <Button layoutX="55.0" layoutY="255.0" mnemonicParsing="false" onAction="#viewPastReportOC" prefHeight="25.0" prefWidth="162.0" text="View Past Reports" />
-      <Button layoutX="55.0" layoutY="298.0" mnemonicParsing="false" onAction="#submitDefectReportOC" prefHeight="25.0" prefWidth="162.0" text="Submit Defect Report" />
+      <Button layoutX="55.0" layoutY="256.0" mnemonicParsing="false" onAction="#generateReportOC" prefHeight="25.0" prefWidth="162.0" text="Generate Report" />
+      <Button layoutX="55.0" layoutY="295.0" mnemonicParsing="false" onAction="#viewPastReportOC" prefHeight="25.0" prefWidth="162.0" text="View Past Reports" />
+      <Button layoutX="55.0" layoutY="210.0" mnemonicParsing="false" onAction="#submitDefectReportOC" prefHeight="25.0" prefWidth="162.0" text="Submit Defect Report" />
       <Button layoutX="55.0" layoutY="338.0" mnemonicParsing="false" onAction="#MonitorTrendsOC" prefHeight="25.0" prefWidth="162.0" text="Monitor Trends" />
       <Button layoutX="259.0" layoutY="308.0" mnemonicParsing="false" onAction="#editProfileOC" prefHeight="56.0" prefWidth="98.0" text="Edit Profile" />
       <Button layoutX="393.0" layoutY="308.0" mnemonicParsing="false" onAction="#signOutOC" prefHeight="56.0" prefWidth="98.0" text="Sign Out" />

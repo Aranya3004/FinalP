@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="284.0" prefWidth="499.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mainpkg.demo13.designer_Goal8_TransferFilesController">
+    <children>
+        <Label layoutX="20.0" layoutY="10.0" style="-fx-font-size:16px; -fx-font-weight:bold;" text="Transfer Files To Print Operator" />
+        <Label layoutX="20.0" layoutY="50.0" text="Select Print-Ready File" />
+        <ComboBox fx:id="selectPrintReadyFileCB" layoutX="160.0" layoutY="46.0" prefWidth="320.0" />
+        <Button layoutX="160.0" layoutY="90.0" onAction="#sendPrintOperatorOA" prefWidth="150.0" text="Send to Print Operator" />
+        <Label fx:id="confirmationLabel" layoutX="160.0" layoutY="130.0" prefWidth="320.0" textFill="green" />
+      <Button layoutX="415.0" layoutY="199.0" mnemonicParsing="false" onAction="#HomeOA" text="Home" />
+    </children>
+</AnchorPane>

@@ -57,5 +57,17 @@ public class LogInController
             scene = new Scene(root);
             stage.setScene(scene);
         }
+        else if (username.equals("DD") && password.equals("1234") ){
+            Parent root = FXMLLoader.load(getClass().getResource("/mainpkg.demo13/designerDashboard.fxml"));
+            stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+            scene = new Scene(root);
+            stage.setScene(scene);
+        }
+        else if (username.equals("PO") && password.equals("1234") ) {
+            Parent root = FXMLLoader.load(getClass().getResource("/mainpkg.demo13/printOperatorDashboard.fxml"));
+            stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            scene = new Scene(root);
+            stage.setScene(scene);
+        }
     }
 }

@@ -8,12 +8,11 @@
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.Delivery.DashboardController">
    <children>
       <Button layoutX="57.0" layoutY="154.0" mnemonicParsing="false" onAction="#viewAssignedDeliveriesOC" prefHeight="25.0" prefWidth="199.0" text="View assigned deliveries" />
-      <Button layoutX="56.0" layoutY="187.0" mnemonicParsing="false" onAction="#updateDeliveryStatusOC" prefHeight="25.0" prefWidth="199.0" text="Update delivery status" />
-      <Button layoutX="57.0" layoutY="224.0" mnemonicParsing="false" onAction="#reportDeliveryIssuesOC" prefHeight="25.0" prefWidth="199.0" text="Report delivery issues" />
-      <Button layoutX="57.0" layoutY="258.0" mnemonicParsing="false" onAction="#generateDeliveryReportOC" prefHeight="25.0" prefWidth="199.0" text="Generate delivery Report" />
-      <Button layoutX="57.0" layoutY="292.0" mnemonicParsing="false" onAction="#viewDeliveryPerformanceMetricsOC" text="View Delivery Performance metrics" />
+      <Button layoutX="57.0" layoutY="225.0" mnemonicParsing="false" onAction="#updateDeliveryStatusOC" prefHeight="25.0" prefWidth="199.0" text="Update delivery status" />
+      <Button layoutX="57.0" layoutY="262.0" mnemonicParsing="false" onAction="#reportDeliveryIssuesOC" prefHeight="25.0" prefWidth="199.0" text="Report delivery issues" />
+      <Button layoutX="57.0" layoutY="294.0" mnemonicParsing="false" onAction="#generateDeliveryReportOC" prefHeight="25.0" prefWidth="199.0" text="Generate delivery Report" />
       <Button layoutX="288.0" layoutY="296.0" mnemonicParsing="false" onAction="#updatePersonalProfileInfoOC" prefHeight="55.0" prefWidth="117.0" text="Edit Profile" />
-      <Button layoutX="57.0" layoutY="325.0" mnemonicParsing="false" onAction="#viewDeliveryScheduleOC" prefHeight="25.0" prefWidth="199.0" text="View delivery schedule" />
+      <Button layoutX="57.0" layoutY="187.0" mnemonicParsing="false" onAction="#viewDeliveryScheduleOC" prefHeight="25.0" prefWidth="199.0" text="View delivery schedule" />
       <Button layoutX="418.0" layoutY="296.0" mnemonicParsing="false" onAction="#signOutOC" prefHeight="55.0" prefWidth="117.0" text="Sign out" />
       <Label layoutX="145.0" layoutY="47.0" text="BONJOUR DELIVERY GUY">
          <font>

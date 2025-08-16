@@ -6,17 +6,18 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC_Staff.UpdateProfileInfoController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalp.Arrow.QC.UpdateProfileInfoController">
    <children>
-      <TextField fx:id="nameTF" layoutX="225.0" layoutY="108.0" promptText="Name: " />
-      <TextField fx:id="phoneTF" layoutX="225.0" layoutY="144.0" promptText="Phone: " />
-      <TextField fx:id="emailTF" layoutX="225.0" layoutY="184.0" promptText="Email: " />
-      <Button layoutX="233.0" layoutY="239.0" mnemonicParsing="false" onAction="#saveOC" prefHeight="95.0" prefWidth="133.0" text="Save" />
+      <TextField fx:id="nameTF" layoutX="123.0" layoutY="120.0" promptText="Name: " />
+      <TextField fx:id="phoneTF" layoutX="123.0" layoutY="156.0" promptText="Phone: " />
+      <TextField fx:id="emailTF" layoutX="123.0" layoutY="196.0" promptText="Email: " />
+      <Button layoutX="131.0" layoutY="251.0" mnemonicParsing="false" onAction="#saveOC" prefHeight="95.0" prefWidth="133.0" text="Save" />
       <Label layoutX="123.0" layoutY="45.0" text="PERSONAL INFORMATION">
          <font>
             <Font size="30.0" />
          </font>
       </Label>
       <Button layoutX="527.0" layoutY="360.0" mnemonicParsing="false" onAction="#homeOC" text="HOME" />
+      <Label fx:id="saveInfoL" layoutX="326.0" layoutY="120.0" prefHeight="99.0" prefWidth="149.0" />
    </children>
 </AnchorPane>
